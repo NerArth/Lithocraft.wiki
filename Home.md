@@ -16,7 +16,7 @@ The way the different modules are planned to work together allows for choice in 
 ## Core
 The **Core** module focuses on simple changes to vanilla gameplay, with the addition of new recipes allowing for new or alternative processes, such as allowing rock blocks to be turned into loose stones, and stones into gravel and then into sand. This module also tweaks gameplay through patches, making changes like extending the burn time of peat.
 
-This module also has the biggest decorative aspect out of all the modules, adding new blocks for fun.
+This module also has the biggest decorative aspect out of all the modules, adding new blocks for fun. The gameplay changes and processes in the Core mostly relate directly to rock or agriculture directly.
 
 ## Chemistry
 (PH) The **Chemistry** module focuses on more complex changes to gameplay, with the addition of complex multi-step recipes. It is dependent on the **Core** module to function.
