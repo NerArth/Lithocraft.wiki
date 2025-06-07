@@ -1,0 +1,15 @@
+# Tweaks
+
+The mod makes several simple gameplay changes.
+
+- Charcoal, brown coal (lignite) and black coal are usable in clay ovens.
+- Full rock blocks (cracked/regular) in crafting with a pickaxe for a better yield of stones.
+- Full blocks of ungraded ore (coal, sulfur and alum, etc.) in crafting with a pickaxe for a better yield.
+- Gravel can be crafted from loose stones using a pickaxe.
+- Sand can be crafted from gravel using a sieve.
+- Textures in open crates for:
+    - Loose stone, some ungraded ores/coals and clay.
+    - Many other vanilla items/blocks.
+- Peat burn time increased to 122s.
+- Recipes for deconstructing some items made of stone, like wall fences and paths (supports More Roads).
+- Recipes for making compost from hides.
