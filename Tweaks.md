@@ -13,3 +13,5 @@ The mod makes several simple gameplay changes.
 - Peat burn time increased to 122s.
 - Recipes for deconstructing some items made of stone, like wall fences and paths (supports More Roads).
 - Recipes for making compost from hides.
+- Recipe for cobbleskull.
+- Recipe for making potash.
