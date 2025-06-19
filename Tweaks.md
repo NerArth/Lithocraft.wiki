@@ -15,3 +15,4 @@ The mod makes several simple gameplay changes.
 - Recipes for making compost from hides.
 - Recipe for cobbleskull.
 - Recipe for making potash.
+- Full slate roofing block
