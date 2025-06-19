@@ -25,3 +25,6 @@ This module also has the biggest decorative aspect out of all the modules, addin
 
 ## Metallurgy
 (PH) The **Metallurgy** module focuses on the addition of new metals and new metal forming processes. It is also dependent on the **Core** module to function and most of its features also rely on the **Chemistry** module.
+
+# About this Wiki
+Anybody is free to contribute to the mod's Wiki.
