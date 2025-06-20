@@ -16,4 +16,4 @@ The mod makes several simple gameplay changes.
 - Recipe for cobbleskull.
 - Recipe for making potash.
 - Full slate roofing block
-- Recipes of convenience for pottery and clay moulds. (v0.6.0)
+- New recipes of convenience for pottery and clay moulds. (v0.6.0)
