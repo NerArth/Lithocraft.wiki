@@ -5,7 +5,7 @@ A large part of this thematic focus comes from rock-based and mineral-based proc
 
 # Modules
 Medieval industry is divided into modules:
-- [Core](https://mods.vintagestory.at/lithocraft)
+- [Core (VS ModDB](https://mods.vintagestory.at/lithocraft)
 - Chemistry (TBA)
 - Metallurgy (TBA)
 
